@@ -1,0 +1,14 @@
+2026-12-21 11:07:09 | Loaded 4 player(s).
+2026-12-21 11:09:32 | Added Casual player 105 'testuser'.
+2026-12-21 11:10:28 | Recorded session for player 105: Chess, 2 h, score 300.
+2026-12-21 11:12:02 | Exported 'Top Scores' to C:\Users\Hp\Downloads\GameLibrary\data\report_20261221_111202.csv.
+2026-12-21 11:12:33 | Rejected action: No player with ID 999.
+2026-12-21 11:15:48 | Loaded 5 player(s).
+2026-12-21 11:16:09 | Added Competitive player 87 'adam'.
+2026-12-21 11:16:26 | Recorded session for player 87: Chess, 4 h, score 350.
+2026-12-21 11:16:46 | Corrected Chess for player 87: 3 h, score 320.
+2026-12-21 11:17:00 | Renamed player 87 from 'adam' to 'adam1'.
+2026-12-21 11:17:09 | Rejected action: No player with ID 1099.
+2026-12-21 11:17:16 | Removed player 105.
+2026-12-21 11:17:53 | Exported 'Top Scores' to C:\Users\Hp\Downloads\GameLibrary\data\report_20261221_111753.csv.
+2026-12-21 11:18:15 | Application closed.

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "competitive",
+    "Category": "Competitive",
+    "Id": 87,
+    "Username": "adam1",
+    "Games": [
+      {
+        "GameName": "Chess",
+        "HoursPlayed": 3,
+        "HighScore": 320
+      }
+    ]
+  },
+  {
+    "type": "casual",
+    "Category": "Casual",
+    "Id": 101,
+    "Username": "PixelPanda",
+    "Games": [
+      {
+        "GameName": "Star Hopper",
+        "HoursPlayed": 42.5,
+        "HighScore": 8800
+      }
+    ]
+  },
+  {
+    "type": "competitive",
+    "Category": "Competitive",
+    "Id": 102,
+    "Username": "NovaStrike",
+    "Games": [
+      {
+        "GameName": "Star Hopper",
+        "HoursPlayed": 18,
+        "HighScore": 15400
+      },
+      {
+        "GameName": "Dungeon Dash",
+        "HoursPlayed": 7.5,
+        "HighScore": 9100
+      }
+    ]
+  },
+  {
+    "type": "casual",
+    "Category": "Casual",
+    "Id": 103,
+    "Username": "MossyFox",
+    "Games": [
+      {
+        "GameName": "Dungeon Dash",
+        "HoursPlayed": 61,
+        "HighScore": 4300
+      }
+    ]
+  },
+  {
+    "type": "competitive",
+    "Category": "Competitive",
+    "Id": 104,
+    "Username": "ByteKnight",
+    "Games": [
+      {
+        "GameName": "Turbo Trails",
+        "HoursPlayed": 33,
+        "HighScore": 12750
+      }
+    ]
+  }
+]
