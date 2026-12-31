@@ -1,0 +1,16 @@
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\bin\Debug\net10.0\GameLibrary.App.exe
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\bin\Debug\net10.0\GameLibrary.App.deps.json
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\bin\Debug\net10.0\GameLibrary.App.runtimeconfig.json
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\bin\Debug\net10.0\GameLibrary.App.runtimeconfig.dev.json
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\bin\Debug\net10.0\GameLibrary.App.dll
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\bin\Debug\net10.0\GameLibrary.App.pdb
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.AssemblyInfoInputs.cache
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.AssemblyInfo.cs
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.dll
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\refint\GameLibrary.App.dll
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.pdb
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibrary.App.genruntimeconfig.cache
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\ref\GameLibrary.App.dll
+C:\Users\Hp\Downloads\GameLibrary\GameLibrary.App\obj\Debug\net10.0\GameLibr.969A8CB4.Up2Date
